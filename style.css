@@ -21,3 +21,8 @@ body {
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
+@media (max-width: 500px) {
+  body {
+    background-position: 0 0, 92% 0;
+  }
+}

@@ -2,11 +2,20 @@ body {
   margin: 0;
   min-height: 100vh;
   box-sizing: border-box;
+  /* ↑CSSの箱の中身の周りの余白(padding）と枠線（border）を
+       含める場合はborder-box、含めない場合はcontent-box
+       梱包でいうとborder-boxは段ボールの大きさ、content-boxは商品の大きさ*/
   text-align: center;
   padding-top: 65vh;
   background:
     linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)),
     url("./girl.jpg") 60% 20% / cover no-repeat;
+  /* linear-gradient（向き、最初の色、最後の色）
+     向きを省略すると上から下になる
+    • background-color で白を指定すると、白は写真の裏に入るので見えない
+    • linear-gradient で作った白なら、写真の上に乗せられる
+    • linear-gradient は「最初の色」と「最後の色」を書くものなので、両方に同じ白を書く
+      0.4は紙の白さ。0は透明、1は真っ白*/
 }
 
 #fade-button-random {
@@ -18,11 +27,18 @@ body {
   background-color: #07f;
   color: #fff;
   text-shadow: 0 0 4px #000;
+  /* 文字が白いので、背景が白っぽいときでも
+     テキストに影をつけてみやすくしてくれる。
+     １つめの０：影を右にずらす量、２つ目の０は影を下にずらす量
+     4px:ぼかす量、#000:影の色（これは黒） */
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
 @media (max-width: 500px) {
   body {
     background-position: 0 0, 92% 0;
+    /* background-position:１枚目の横 １枚目の縦、２枚目の横 ２枚目の縦
+       今回は１枚目が白い紙、２枚目が写真、スマホ画面にしたときに被写体が上手に正面に来るように
+       横の％を微調整した。今回は手に持ったスマホが画面外にいかないように調整。*/
   }
 }

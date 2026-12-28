@@ -8,7 +8,7 @@ body {
   text-align: center;
   padding-top: 65vh;
   background:
-    linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)),
+    linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)),
     url("./girl.jpg") 60% 20% / cover no-repeat;
   /* linear-gradient（向き、最初の色、最後の色）
      向きを省略すると上から下になる
